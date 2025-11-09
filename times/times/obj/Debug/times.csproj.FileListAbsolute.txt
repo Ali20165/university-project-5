@@ -1,0 +1,6 @@
+c:\users\admin\documents\visual studio 2015\Projects\times\times\bin\Debug\times.exe.config
+c:\users\admin\documents\visual studio 2015\Projects\times\times\obj\Debug\times.csprojResolveAssemblyReference.cache
+c:\users\admin\documents\visual studio 2015\Projects\times\times\bin\Debug\times.exe
+c:\users\admin\documents\visual studio 2015\Projects\times\times\bin\Debug\times.pdb
+c:\users\admin\documents\visual studio 2015\Projects\times\times\obj\Debug\times.exe
+c:\users\admin\documents\visual studio 2015\Projects\times\times\obj\Debug\times.pdb
